@@ -1,0 +1,8 @@
+{
+  "files.encoding": "utf8",
+  "markdown.preview.breaks": true,
+  "search.exclude": {
+    "**/.git": true
+  }
+}
+
