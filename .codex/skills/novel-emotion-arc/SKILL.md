@@ -49,6 +49,8 @@ All three emotion scores must be at least 90. Any emotion score below 90 blocks 
 
 If the chapter is `主线`, the review must explicitly state why emotion scoring is not triggered and where the emotional thread will reconnect. Do not use `主线` as a loophole when emotional pressure drives decisions.
 
+Emotional pacing must not be compressed to fit a preset chapter count. Protection, surveillance, debt, jealousy, trust fracture, rivalry, restraint, and repair need behavior evidence and consequence. If a relationship turn lacks space, recommend expansion, deferral, or reordering and update the dynamic volume plan.
+
 ## Second Lead / Rival Rules
 
 - A second lead may like the heroine only if they have independent identity, goals, pressure, and moral boundaries.
@@ -63,5 +65,6 @@ If the chapter is `主线`, the review must explicitly state why emotion scoring
 - Letting emotion decorate plot without changing information, risk, protection, refusal, or sacrifice.
 - Writing attraction as appearance description without action cost.
 - Repeating distrust without new evidence.
+- Compressing a trust fracture, misunderstanding, protection choice, or rivalry into a conclusion paragraph because the volume is being forced into a fixed chapter count.
 - Letting a rival become a tool instead of a person with stakes.
 - Recording relationship changes only in `01_人物列表库`; emotional shifts also belong in `15_感情关系库`.
