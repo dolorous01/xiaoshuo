@@ -13,6 +13,8 @@ Foreshadowing must feel like story, not author notes. A clue should enter throug
 
 Suspicious details need consequences. If a clue is almond-oil scent, a damp seal, old seal ink, ash, a missing page, a waist token, a transfer tag, an abnormal ledger page, or an exposed old object, the scene must show who notices it, what pressure it creates, how the character answers, why the opposing side stops or changes tactics, and what record or next pressure remains.
 
+But a consequence is not always interrogation or inspection. If normal-person logic says the protagonist should avoid touching the suspicious old object, refuse old stock, seal it briefly, or wait for the person who wants it to expose themselves, use that route. Do not force a heroine to inspect old goods merely because the clue needs visibility.
+
 ## Forbidden Patterns
 
 Flag and rewrite these unless the chapter is a deliberate reveal scene and the character has enough evidence:
@@ -26,6 +28,7 @@ Flag and rewrite these unless the chapter is a deliberate reveal scene and the c
 - Compressed reveal stacks: multiple clues are strung together only because the outline is trying to finish within a preset chapter count.
 - Suspicious clue with no reaction: an abnormal scent, seal, ash, token, page, or object appears but no one presses it, no one solves it, and no pressure remains.
 - Opponent stops for author convenience: a clerk, guard, servant, witness, or rival finds a usable abnormality but drops it without procedure, risk, witness pressure, stronger counterproof, or orders to shift tactics.
+- False-clue texture: a detail is written as visibly abnormal, such as a new unpainted sign, newly changed bolt, lighter color, nail holes, scratches, ash marks, or repair traces, but it has no next-use chapter, no recovery window, and no character consequence.
 
 ## Better Carriers
 
@@ -62,6 +65,7 @@ Before keeping a clue paragraph, answer:
 - Who, if anyone, would use this abnormality to press, threaten, delay, test, or bargain?
 - Why does that person stop pressing or change tactics, and is that reason visible in the scene?
 - What record, token, witness, damaged object, or next-chapter pressure remains?
+- If the abnormality is only visual texture, will readers expect payoff? If yes, either assign a lifecycle and recovery window or remove the abnormality.
 - Can the same meaning be shown through object, dialogue, scene, or plan instead of a noun list?
 - Is this a reveal chapter? If not, can the connection stay incomplete?
 - Is the clue chain being rushed to hit a fixed chapter target? If yes, split, defer, or re-stage it and update the dynamic volume plan.
@@ -93,6 +97,7 @@ When reviewing a chapter:
 - Student reader fails it if the suspicious detail does not create tension,爽点, danger, romance pressure, or追读欲.
 - Novelist fails it if the clue lacks a scene chain of pressure, response, counter-response, and consequence.
 - Social elite fails it if the opposing side has no plausible reason to stop questioning an exploitable clue.
+- All reviewers fail it if the prose creates a false clue through abnormal description but the story has no plan to use or recover it.
 
 If this problem appears in a non-reveal chapter, prefer `修改章节`. If it causes a character to know too much or forces a plot turn without evidence, use `修改剧情内容`.
 

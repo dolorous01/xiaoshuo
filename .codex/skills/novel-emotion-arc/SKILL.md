@@ -11,6 +11,8 @@ Use this skill with `romance-novel-writing` whenever a chapter includes meaningf
 
 Emotion must change choices. A feeling counts only if it changes what a character hides, risks, refuses, protects, misreads, reveals, delays, or sacrifices.
 
+Small warmth can maintain a relationship without becoming a major romance turn. In a `主线` chapter, a short comfort, protective arrangement, or servant-master care beat may keep characters human without triggering emotion scoring, unless it changes trust, risk, sacrifice, jealousy, debt, or the next plot choice. Do not flatten warmth away just to avoid emotion review.
+
 Track plot development in three lanes:
 
 - `主线`: case, power, evidence, political pressure, external crisis.
@@ -63,6 +65,7 @@ Emotional pacing must not be compressed to fit a preset chapter count. Protectio
 - Marking a chapter as `主线` to avoid emotion scoring when protection, jealousy, debt, or trust fracture actually drives choices.
 - Recording only the main couple while ignoring a maid, family member, rival, or political marriage pressure that changes the scene.
 - Letting emotion decorate plot without changing information, risk, protection, refusal, or sacrifice.
+- Over-correcting voice control until restrained characters never comfort, respond, or soften. 克制不等于冷硬；人物温度可以通过短句、递物、护住、分工和替对方承受风险来写。
 - Writing attraction as appearance description without action cost.
 - Repeating distrust without new evidence.
 - Compressing a trust fracture, misunderstanding, protection choice, or rivalry into a conclusion paragraph because the volume is being forced into a fixed chapter count.
