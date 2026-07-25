@@ -1,0 +1,4 @@
+interface:
+  display_name: "网文场景旁白"
+  short_description: "把剧情控制卡与角色素材写成自然连贯的中文网文正文候选"
+  default_prompt: "Use $webnovel-scene-narrator to turn the current plot-control card and character materials into one Chinese web-novel scene unit."

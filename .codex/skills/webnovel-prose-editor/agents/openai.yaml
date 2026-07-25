@@ -1,0 +1,4 @@
+interface:
+  display_name: "网文文风修订"
+  short_description: "专门修顺中文网文对白、旁白、动作、情绪与场景阅读节奏"
+  default_prompt: "Use $webnovel-prose-editor to revise the current Chinese web-novel candidate without changing its plot facts."
